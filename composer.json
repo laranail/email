@@ -74,7 +74,7 @@
         "pestphp/pest-plugin-laravel": "^3.0||^4.1",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan": "^2.1",
-        "rector/rector": "^2.5.8"
+        "rector/rector": "^2.8"
     },
     "autoload": {
         "psr-4": {
