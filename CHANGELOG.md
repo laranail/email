@@ -7,6 +7,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed -- `laravel/framework` floor raised to 13.46
+
+- `laravel/framework` now requires `^13.46`. Releases from 13.0.0 to 13.45.x are named by security
+  advisories published on 2026-11-17, 2026-11-24, 2026-12-02 and 2026-12-09, and Composer's security
+  blocking refuses them, so no installation could resolve to them anyway; the constraint now says so.
+
 ### Changed
 
 - A guard now keeps literal credentials out of the tests, and every credential the tests generate is named with a single-word purpose, so secret scanning has nothing to report. `laranail/package-tools` in `require` is now `^0.1.10`, the first release with the purpose check.

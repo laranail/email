@@ -63,7 +63,7 @@
         "laranail/console": "^0.1",
         "laranail/package-tools": "^0.1.10",
         "laranail/validation": "^0.1",
-        "laravel/framework": "^13.0"
+        "laravel/framework": "^13.46"
     },
     "require-dev": {
         "larastan/larastan": "^3.9.3",
