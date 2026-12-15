@@ -163,7 +163,7 @@ Questions and ideas in [Discussions](https://github.com/laranail/email/discussio
 ## Contributing & security
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities per [SECURITY.md](SECURITY.md)
-(opensource@simtabi.com); participation follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+(security@simtabi.com); participation follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## License
 

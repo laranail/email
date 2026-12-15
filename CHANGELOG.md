@@ -101,6 +101,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
+- The README sent vulnerability reports to `opensource@simtabi.com`, the community inbox. It now names
+  `security@simtabi.com`, the dedicated disclosure address.
 - **The published config was never read.** The package reads `config('laranail.email.*')` and
   published its file to `config/laranail-email.php`. Laravel keys config by *filename*, so the
   published copy loaded under `laranail-email` and nothing looked there — the packaged defaults kept
